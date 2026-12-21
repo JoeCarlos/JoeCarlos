@@ -61,6 +61,19 @@ No **Itaú Unibanco**, trabalho na **Squad BNDES Atacado** projetando e implemen
 
 </div>
 
+
+## 🐍 Minhas contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoeCarlos/JoeCarlos/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoeCarlos/JoeCarlos/output/github-contribution-grid-snake.svg"/>
+  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/JoeCarlos/JoeCarlos/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
 ## 🧭 Trajetória
 
 - **Itaú Unibanco** — Analista de Engenharia de TI (desde 2022; Pleno desde 2026), Squad BNDES Atacado
